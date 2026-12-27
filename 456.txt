@@ -1,1 +1,2 @@
-This is my second file.
+<<<<<<< HEAD
+This is my second file v2
