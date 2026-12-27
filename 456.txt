@@ -1,2 +1,2 @@
-<<<<<<< HEAD
+
 This is my second file v2
